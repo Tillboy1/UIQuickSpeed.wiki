@@ -1,4 +1,6 @@
 I wanted to sort out what was required for a UI so i designed a flow chart for all the interactions available
-%3CmxGraphModel%3E%3Croot%3E%3CmxCell%20id%3D%220%22%2F%3E%3CmxCell%20id%3D%221%22%20parent%3D%220%22%2F%3E%3CmxCell%20id%3D%222%22%20parent%3D%221%22%20style%3D%22shape%3Dparallelogram%3Bperimeter%3DparallelogramPerimeter%3BwhiteSpace%3Dwrap%3Bhtml%3D1%3BfixedSize%3D1%3B%22%20value%3D%22Master%20Volume%26amp%3Bnbsp%3B%26lt%3Bdiv%26gt%3BSlider%26lt%3B%2Fdiv%26gt%3B%22%20vertex%3D%221%22%3E%3CmxGeometry%20height%3D%2260%22%20width%3D%22120%22%20x%3D%22852%22%20y%3D%22850%22%20as%3D%22geometry%22%2F%3E%3C%2FmxCell%3E%3C%2Froot%3E%3C%2FmxGraphModel%3E
+
+
+<img width="1790" height="1511" alt="OptionsMenuFunctions drawio" src="https://github.com/user-attachments/assets/a92d971a-c1b3-44a0-b026-c4a940495e20" />
 
 I'm uncertain if it is operational but helps keep track of locations for setting it up so far
